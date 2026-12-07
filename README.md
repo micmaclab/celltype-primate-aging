@@ -8,7 +8,7 @@ This repository hosts data, code, and links to external resources used to genera
 
 
 
-**Provisionally accepted at *Nature Communications*** 🎉🎉🎉
+**Accepted at *Nature Communications*** 🎉🎉🎉
 
   
 
